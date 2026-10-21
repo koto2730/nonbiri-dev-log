@@ -1,4 +1,43 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[のんびりDev-log RSS Feed]]></title><description><![CDATA[開発系の活動を残すためのブログ]]></description><link>https://koto2730.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Thu, 30 Jul 2026 22:48:41 GMT</lastBuildDate><item><title><![CDATA[LocalNode 1.4.0]]></title><description><![CDATA[リリース内容 LocalNode 1.4.0 を公開しました。 今回のアップデートでは、フォルダ閲覧や画像表示まわりを中心に、日常的に使いやすくなる機能を追加しています。 配布状況 Android (APK/AAB): GitHub…]]></description><link>https://koto2730.github.io/2026/04/23/</link><guid isPermaLink="false">https://koto2730.github.io/2026/04/23/</guid><pubDate>Thu, 23 Apr 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;リリース内容&lt;/h2&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[のんびりDev-log RSS Feed]]></title><description><![CDATA[開発系の活動を残すためのブログ]]></description><link>https://koto2730.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Wed, 21 Oct 2026 21:12:57 GMT</lastBuildDate><item><title><![CDATA[Latest News]]></title><description><![CDATA[最近更新していませんでしたが、アプリを追加したので更新しておきます。 リリース内容 以下をGoogle Play ストアで公開しました。 Kotonote…]]></description><link>https://koto2730.github.io/2026/10/22/</link><guid isPermaLink="false">https://koto2730.github.io/2026/10/22/</guid><pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;最近更新していませんでしたが、アプリを追加したので更新しておきます。&lt;/p&gt;
+&lt;h2&gt;リリース内容&lt;/h2&gt;
+&lt;p&gt;以下をGoogle Play ストアで公開しました。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Kotonote&lt;/strong&gt;: 付箋紙ノートアプリ&lt;/p&gt;
+&lt;p&gt;ノートアプリは数多くありますが、一覧なしで付箋のように使い、使い終わったら付箋を捨てるように消してしまう
+というコンセプトで作りました。入力はテキスト、画像、写真、動画、音声などから選べます。
+UIデザインもほぼAIに任せていて、少しきれいな感じに仕上がったようです。
+この使い方ではネット接続は必要ないため、通信機能には対応していません。必要な場合は共有機能から別のアプリにデータを渡してください。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Kotodo&lt;/strong&gt;: ToDo管理アプリ&lt;/p&gt;
+&lt;p&gt;すでにTodoistのようなツールはいくらでもあるのですが、個人の日課や備忘メモにはネットが必要ないので、通信機能のないバージョンを作ってもらいました。
+これもUIまでAIに任せましたが、こちらはそれほどきれいな見た目にはなりませんでした。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;配布状況&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Android&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Android（APK/AAB）&lt;/strong&gt;：GitHubからすぐにダウンロードできます。ストア版は審査待ちです。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;最近の話&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;AIツールについて&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;こなれてきて非常に効率よく開発できるため、GitHubリポジトリの数も増えました。
+Kotonoteなどは、ストアに公開するためのリソースも作ってもらい、2〜3時間で審査まで持っていっています。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;リポジトリについて&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;アカウント名はkoto2730なので、先頭に「koto」を付けてリポジトリやアプリ名を作っています。
+これは、いちいちアプリ名を考えるのが面倒なのと、他のアプリと名前が重複するのを避けるためで、自己主張が強いわけではないですね。
+「koto」を付けておけば、だいたい他とは重複しないように感じています。&lt;/p&gt;
+&lt;p&gt;アカウント名の&lt;strong&gt;koto2730&lt;/strong&gt;ですが、メインのメールアドレスは&lt;strong&gt;&lt;a href=&quot;mailto:koto2730oss@gmail.com&quot;&gt;koto2730oss@gmail.com&lt;/a&gt;&lt;/strong&gt;で、「oss」を付けています。
+あとからGmailアカウントを取得しようとしたところ、他の方がすでに取得していたため、このようにしました。「oss」が付いていないメールアドレスは別の方のものなので、私に連絡を取りたい場合はお気を付けください。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content:encoded></item><item><title><![CDATA[LocalNode 1.4.0]]></title><description><![CDATA[リリース内容 LocalNode 1.4.0 を公開しました。 今回のアップデートでは、フォルダ閲覧や画像表示まわりを中心に、日常的に使いやすくなる機能を追加しています。 配布状況 Android (APK/AAB): GitHub…]]></description><link>https://koto2730.github.io/2026/04/23/</link><guid isPermaLink="false">https://koto2730.github.io/2026/04/23/</guid><pubDate>Thu, 23 Apr 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;リリース内容&lt;/h2&gt;
 &lt;p&gt;LocalNode 1.4.0 を公開しました。&lt;/p&gt;
 &lt;p&gt;今回のアップデートでは、フォルダ閲覧や画像表示まわりを中心に、日常的に使いやすくなる機能を追加しています。&lt;/p&gt;
 &lt;h3&gt;配布状況&lt;/h3&gt;
