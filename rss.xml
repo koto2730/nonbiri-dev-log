@@ -1,4 +1,90 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[のんびりDev-log RSS Feed]]></title><description><![CDATA[開発系の活動を残すためのブログ]]></description><link>https://koto2730.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Wed, 21 Oct 2026 21:12:57 GMT</lastBuildDate><item><title><![CDATA[Latest News]]></title><description><![CDATA[最近更新していませんでしたが、アプリを追加したので更新しておきます。 リリース内容 以下をGoogle Play ストアで公開しました。 Kotonote…]]></description><link>https://koto2730.github.io/2026/10/22/</link><guid isPermaLink="false">https://koto2730.github.io/2026/10/22/</guid><pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;最近更新していませんでしたが、アプリを追加したので更新しておきます。&lt;/p&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[のんびりDev-log RSS Feed]]></title><description><![CDATA[開発系の活動を残すためのブログ]]></description><link>https://koto2730.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Tue, 17 Nov 2026 02:02:35 GMT</lastBuildDate><item><title><![CDATA[kotodo and piBrick]]></title><description><![CDATA[リリース内容 Kotodo: ToDo管理アプリ いくつか不具合があったので、まとめて修正しています。(v0.0.5->v0.0.8) 配布状況 Android Android（APK/AAB）：GitHub…]]></description><link>https://koto2730.github.io/2026/11/17/</link><guid isPermaLink="false">https://koto2730.github.io/2026/11/17/</guid><pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;リリース内容&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Kotodo&lt;/strong&gt;: ToDo管理アプリ&lt;/p&gt;
+&lt;p&gt;いくつか不具合があったので、まとめて修正しています。(v0.0.5-&gt;v0.0.8)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;配布状況&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Android&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Android（APK/AAB）&lt;/strong&gt;：GitHubからすぐにダウンロードできます。ストア版も公開中です。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;最近の話&lt;/h3&gt;
+&lt;h4&gt;piBrickを購入&lt;/h4&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 630px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/nonbiri-dev-log/static/b7e0de289f32b2f917da5930807764bf/64715/PXL_20261117_010018557.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 132.91139240506328%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABAACAwX/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAATu81Nc7Nkc3ctNs0f/EABwQAAIBBQEAAAAAAAAAAAAAAAIDAAEREjEyBP/aAAgBAQABBQJdLmArOarngxfpAZfKrNxfLtxfP//EABURAQEAAAAAAAAAAAAAAAAAAAEg/9oACAEDAQE/AWP/xAAVEQEBAAAAAAAAAAAAAAAAAAABIP/aAAgBAgEBPwEj/8QAIBAAAgEBCQAAAAAAAAAAAAAAAAERAgMQEiAhIlFhkf/aAAgBAQAGPwLesSgcWcQVLu7VeIbXI83/xAAeEAEAAgIBBQAAAAAAAAAAAAABABExQRAhUWGhsf/aAAgBAQABPyE0qDSPAPIExhQOZ7iusvO5ogcGUylzLi9oOP3n/9oADAMBAAIAAwAAABAwFz3/xAAXEQEAAwAAAAAAAAAAAAAAAAABABAh/9oACAEDAQE/EBkL/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQAxUf/aAAgBAgEBPxBdnYZ2/8QAHRABAQEAAgIDAAAAAAAAAAAAAREAITFBcVGhsf/aAAgBAQABPxBGsIBIrPPrNLANZa7oICAcHLgVUmABvfzoVyqIFPF1IJy9xcE4cQ59Yz7bFzm879G//9k=&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;image_1&quot;
+        title=&quot;&quot;
+        src=&quot;/nonbiri-dev-log/static/b7e0de289f32b2f917da5930807764bf/828fb/PXL_20261117_010018557.jpg&quot;
+        srcset=&quot;/nonbiri-dev-log/static/b7e0de289f32b2f917da5930807764bf/ff44c/PXL_20261117_010018557.jpg 158w,
+/nonbiri-dev-log/static/b7e0de289f32b2f917da5930807764bf/a6688/PXL_20261117_010018557.jpg 315w,
+/nonbiri-dev-log/static/b7e0de289f32b2f917da5930807764bf/828fb/PXL_20261117_010018557.jpg 630w,
+/nonbiri-dev-log/static/b7e0de289f32b2f917da5930807764bf/0ede0/PXL_20261117_010018557.jpg 945w,
+/nonbiri-dev-log/static/b7e0de289f32b2f917da5930807764bf/3ac88/PXL_20261117_010018557.jpg 1260w,
+/nonbiri-dev-log/static/b7e0de289f32b2f917da5930807764bf/64715/PXL_20261117_010018557.jpg 6128w&quot;
+        sizes=&quot;(max-width: 630px) 100vw, 630px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 630px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/nonbiri-dev-log/static/667ecf88471774a441f7024500d0d95e/64715/PXL_20261117_010023593.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 132.91139240506328%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEAMQAAABmu5zwFkTzUJGmw//xAAeEAACAAYDAAAAAAAAAAAAAAABAgADBBESISMxMv/aAAgBAQABBQJByIstj5ZmwdKkA55NO7hDp9mwhQLf/8QAFREBAQAAAAAAAAAAAAAAAAAAASD/2gAIAQMBAT8BY//EABURAQEAAAAAAAAAAAAAAAAAAAEg/9oACAECAQE/ASP/xAAcEAACAQUBAAAAAAAAAAAAAAAAAQIREyAiUSH/2gAIAQEABj8C32Q1boSS6RY/CUuvP//EABwQAQADAAIDAAAAAAAAAAAAAAEAESEQYTFBgf/aAAgBAQABPyG4YAWoHQgvajjKB8Ia5R8YXKEFFkRQ6gyj6hNZ1T1k/9oADAMBAAIAAwAAABCI24D/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oACAEDAQE/EI4jGP/EABcRAQEBAQAAAAAAAAAAAAAAAAEAESH/2gAIAQIBAT8QcnYbb//EABwQAQACAwEBAQAAAAAAAAAAAAEAESExQWHRof/aAAgBAQABPxBSjFAFaL/YjOVgu1qEFAgBQRr1Au66WYi87AAp209lsSAHZggmb+oHktSHCbrULPqAx6n/2Q==&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;image_2&quot;
+        title=&quot;&quot;
+        src=&quot;/nonbiri-dev-log/static/667ecf88471774a441f7024500d0d95e/828fb/PXL_20261117_010023593.jpg&quot;
+        srcset=&quot;/nonbiri-dev-log/static/667ecf88471774a441f7024500d0d95e/ff44c/PXL_20261117_010023593.jpg 158w,
+/nonbiri-dev-log/static/667ecf88471774a441f7024500d0d95e/a6688/PXL_20261117_010023593.jpg 315w,
+/nonbiri-dev-log/static/667ecf88471774a441f7024500d0d95e/828fb/PXL_20261117_010023593.jpg 630w,
+/nonbiri-dev-log/static/667ecf88471774a441f7024500d0d95e/0ede0/PXL_20261117_010023593.jpg 945w,
+/nonbiri-dev-log/static/667ecf88471774a441f7024500d0d95e/3ac88/PXL_20261117_010023593.jpg 1260w,
+/nonbiri-dev-log/static/667ecf88471774a441f7024500d0d95e/64715/PXL_20261117_010023593.jpg 6128w&quot;
+        sizes=&quot;(max-width: 630px) 100vw, 630px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;少し前にウィッシュリストに登録していたpiBrickというものがやっと購入でき、最近ようやく届いたので、かるく設定してみました。&lt;/p&gt;
+&lt;p&gt;実は届いたあとに、すぐに一度画面が出るまで動いたものの、他のことで放置していたあとにまた実行してみたら画面が出なくなってしまったので、調べてやっと画面が出るところまで戻った状態です。&lt;/p&gt;
+&lt;p&gt;写真の左から出ているコネクタはミニHDMIです。&lt;/p&gt;
+&lt;p&gt;まだまだカメラが認識できてないとか、日本語入力もしたいなどいろいろあるのですが、動かしてみることはできそうです。&lt;/p&gt;
+&lt;p&gt;ゆっくり進めて行きたいと思います。&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Latest News]]></title><description><![CDATA[最近更新していませんでしたが、アプリを追加したので更新しておきます。 リリース内容 以下をGoogle Play ストアで公開しました。 Kotonote…]]></description><link>https://koto2730.github.io/2026/10/22/</link><guid isPermaLink="false">https://koto2730.github.io/2026/10/22/</guid><pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;最近更新していませんでしたが、アプリを追加したので更新しておきます。&lt;/p&gt;
 &lt;h2&gt;リリース内容&lt;/h2&gt;
 &lt;p&gt;以下をGoogle Play ストアで公開しました。&lt;/p&gt;
 &lt;ul&gt;
