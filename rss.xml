@@ -1,4 +1,44 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[のんびりDev-log RSS Feed]]></title><description><![CDATA[開発系の活動を残すためのブログ]]></description><link>https://koto2730.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Tue, 17 Nov 2026 02:02:35 GMT</lastBuildDate><item><title><![CDATA[kotodo and piBrick]]></title><description><![CDATA[リリース内容 Kotodo: ToDo管理アプリ いくつか不具合があったので、まとめて修正しています。(v0.0.5->v0.0.8) 配布状況 Android Android（APK/AAB）：GitHub…]]></description><link>https://koto2730.github.io/2026/11/17/</link><guid isPermaLink="false">https://koto2730.github.io/2026/11/17/</guid><pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;リリース内容&lt;/h2&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[のんびりDev-log RSS Feed]]></title><description><![CDATA[開発系の活動を残すためのブログ]]></description><link>https://koto2730.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Mon, 23 Nov 2026 10:39:44 GMT</lastBuildDate><item><title><![CDATA[piBrick]]></title><description><![CDATA[piBrickの設定をしつつ自作のゲームを動かしてみた  ひきつづき、時間の合間にpiBrickの設定を進めています。
+キーボードが大体設定ができそうになってきたので、スクショ撮影を設定して、
+itch.io…]]></description><link>https://koto2730.github.io/2026/11/23/</link><guid isPermaLink="false">https://koto2730.github.io/2026/11/23/</guid><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h4&gt;piBrickの設定をしつつ自作のゲームを動かしてみた&lt;/h4&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 630px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/nonbiri-dev-log/static/46f1a4e8a95948ef9db8cf6a137282f2/302a4/20261122_145051_grim.png&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 114.55696202531647%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAXCAIAAACEf/j0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAFhElEQVR42hXP+TvbBwDH8e8/sHZPt+mztjZtN+o+grYkREgQQltHEDc5JKSOHCIJ5iqiiJC44mhaSpyljTkSRBJ9RlWrpqzTdkqCta6tfYZ8F8/zej6/vX/4AF8Gk3TdZG0fVTuQtvGYtvEkUzeSrZPn6caLdFNlWk2l7mm1bqZe+0ysnWvZmJdsLLRrX3X+/Uf/8ZYc0HWnDQwMyoaGn8hkI6NjivEJtVqj1kyr1BqVenpySq1UqadU6kmVSj4xqVBOGYxPaaaUY5/f9gE7vRnvVlc3dZu6De2WbnPjw/qH92sG2g3d7s6ewd7uwd7Bl08f//28f6Rd3/6o/bSr3dGtrX5eug/8eY+U3T/F7Vdx+lSZ3UpahyKjcyKjQ0Gt60wX96Q2DaTUdpJL7hCrmYRWWiSPjCtOD7+TyxGVHTyrBl4KcN5cviebD2OWQxmVrvTy0KF3Mc9B7PA2dngrfHInYfl9eGbqrZRA2ENf+yrPAEFwYG4gAgs9mC4GnpcFexCYsASGY1SqAQRHvSFdTFgCKdrjpHUw7KU+cR9Me7+WXFBC5BAJWfG5haysjNtIhNN4MQZYKAuCEVhQEscpnukQy3CIpvlJlyNXQfI/h6StnZvqFbT89c2FD7HrW6QXS2kLyw3zanxxAQLqUBNpDnTTvK/H068lMJziGE4xdEhMplv5XUQzw7uZi2xPQrQHuLf5wAX+8Mao5hGBZPNN6e4+cnrRi0AsxloA7HBXp0TGiXi6IzHLOTbRhQKHilHOPC9IKQra6YfpjxY8zu5pYE3IK2T1PEVLXabibfD4CveWOcCOcHNNzndNKYQQcp1oOS4YtGuJl0svxq85gCckD/QWS2dG+tp7e6UN/B7x7/P8+QfMuUouQdhG8TUFmFjo1QS2czzHMYkDT6VBA10x4qDCsTJyPau7sSi/LU/SwB/tbZb8Kg0roXAljKc9+f2yB7VVTCr8PBAZ6IG6v+gpWfQcXiHIRyN4kbF8XLOkVSgqmB3MKpXg4yQRgZKQ6A6Kafa1S2RYhYDaqlC0Dpbh3S8AAX4If+WRjwbEvAWpX3aY95iuZd6BPbg8Ka+tqfK3rlxVB43eSczpz6FWMpMLKLblHtTegr77XWEuxgAGjUCP/YdU6jFLR3EgGDs+g8vDe7R6XnvoTS/JqKupftRyZ+K1uHG480FT96xMVH2PwxBmCMRlQY7nAbQPwkdxhFKD3rP6qAM9HgTxi38l8HLRJZHTrXdfifK4fH5VR6uwpalWzBc21qilbaNz1eV9+Wir7wAUCu4jP0JpQC+VHjUDhmwdG/qI/cP0JzL1/FheNQ9PCOXmMPtF0jm5iC5klwp5NfUCdikPafk9gEC4+4ydxEi13lMFeqn1N3Qgaffg8fSjzIPt0LWNRI2C3iuNYuC4hXFYol9uTfXQC+XksABhYQS4wd18Rg5Rhkx1jFTpYUq9+/Be0oquSPcmGgQJej1erycZvrxZ9q7Iw7bVU95t/wKCdStq9ytGABTu5qs48lWB3k+P3WfBpKHViq4Rj0UQvQnGH4KGCwTwZA09Ua8n6kH88XECCIasvHY2PQs4mF8yC0q2wTHsY5k2BFZIVFQAgWhLYDkR0iFUzvVMtksmG8Ziu7GyYCyWG5frzuG4Zee4JJPtTM4AdhfP/mxlZ2bnaGBqY2ds7XDB3OJHM4ufbOwvX3W/YA8ztoGYWFmaWF4xsbU2x6Btg4NsQ0Ns/X2sjL8GHEzOQC5+a2/yDeSSkaeLdUiAFyEuNi3ePzTAC+uPZJOCaSmJJBwWFxEWHRPlH+hv+cM3J4zPWJ47BdgYn7Y1Pm197pTDZaNoLw8u5XaVuGuim8VhxaWGx2mqShQKmUjUwKuoaqotYjDSzc5+dcLoZP8HxQjj5FoUujQAAAAASUVORK5CYII=&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;image_1&quot;
+        title=&quot;&quot;
+        src=&quot;/nonbiri-dev-log/static/46f1a4e8a95948ef9db8cf6a137282f2/f058b/20261122_145051_grim.png&quot;
+        srcset=&quot;/nonbiri-dev-log/static/46f1a4e8a95948ef9db8cf6a137282f2/c26ae/20261122_145051_grim.png 158w,
+/nonbiri-dev-log/static/46f1a4e8a95948ef9db8cf6a137282f2/6bdcf/20261122_145051_grim.png 315w,
+/nonbiri-dev-log/static/46f1a4e8a95948ef9db8cf6a137282f2/f058b/20261122_145051_grim.png 630w,
+/nonbiri-dev-log/static/46f1a4e8a95948ef9db8cf6a137282f2/40601/20261122_145051_grim.png 945w,
+/nonbiri-dev-log/static/46f1a4e8a95948ef9db8cf6a137282f2/302a4/20261122_145051_grim.png 1080w&quot;
+        sizes=&quot;(max-width: 630px) 100vw, 630px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;ひきつづき、時間の合間にpiBrickの設定を進めています。
+キーボードが大体設定ができそうになってきたので、スクショ撮影を設定して、
+itch.ioで公開している自作ゲームのパラダイスビルダーというゲームを動かしてみて撮ってみました。&lt;/p&gt;
+&lt;p&gt;このゲームは、シムシティのようなタイプのゲームで以前プレイした記憶を探りながら作ってみたものです。
+結果、普通にプレイ可能という感じでした。&lt;/p&gt;
+&lt;p&gt;日本語入力も問題なく切り替えできそうなので、普通に使えるかどうかも後少しかなと思っています。&lt;/p&gt;</content:encoded></item><item><title><![CDATA[kotodo and piBrick]]></title><description><![CDATA[リリース内容 Kotodo: ToDo管理アプリ いくつか不具合があったので、まとめて修正しています。(v0.0.5->v0.0.8) 配布状況 Android Android（APK/AAB）：GitHub…]]></description><link>https://koto2730.github.io/2026/11/17/</link><guid isPermaLink="false">https://koto2730.github.io/2026/11/17/</guid><pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;リリース内容&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Kotodo&lt;/strong&gt;: ToDo管理アプリ&lt;/p&gt;
