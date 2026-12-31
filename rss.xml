@@ -1,4 +1,75 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[のんびりDev-log RSS Feed]]></title><description><![CDATA[開発系の活動を残すためのブログ]]></description><link>https://koto2730.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Mon, 23 Nov 2026 10:39:44 GMT</lastBuildDate><item><title><![CDATA[piBrick]]></title><description><![CDATA[piBrickの設定をしつつ自作のゲームを動かしてみた  ひきつづき、時間の合間にpiBrickの設定を進めています。
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[のんびりDev-log RSS Feed]]></title><description><![CDATA[開発系の活動を残すためのブログ]]></description><link>https://koto2730.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Thu, 31 Dec 2026 07:16:36 GMT</lastBuildDate><item><title><![CDATA[piBrick cutomize]]></title><description><![CDATA[最近のpiBrick 3Dプリンターで背面の網状のパーツを白いものにしてみた  データも公開されているし、こういう風に変化をつけるのも良いな。 kotowsというkotoshelfに似たアプリでテキスト入力できるように  kotowsはC言語で作ったけど、AI…]]></description><link>https://koto2730.github.io/2026/12/31/</link><guid isPermaLink="false">https://koto2730.github.io/2026/12/31/</guid><pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;最近のpiBrick&lt;/h2&gt;
+&lt;h3&gt;3Dプリンターで背面の網状のパーツを白いものにしてみた&lt;/h3&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 630px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/nonbiri-dev-log/static/0e7b5a62fa1de2d61f28d2b06102f4c9/64715/PXL_001.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 132.91139240506328%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQL/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwH/2gAMAwEAAhADEAAAAVVTg1xwBzMzaLy0yck//8QAHRAAAgIBBQAAAAAAAAAAAAAAAQIAAwQQERIxQf/aAAgBAQABBQJKQurKCVrScdobRK7VMDAx+8ee/wD/xAAYEQACAwAAAAAAAAAAAAAAAAAAARASIf/aAAgBAwEBPwG0p4f/xAAaEQACAgMAAAAAAAAAAAAAAAAAAQIQERIh/9oACAECAQE/Adc0iS6f/8QAHhAAAgIABwAAAAAAAAAAAAAAACEBERAgMUFRcZH/2gAIAQEABj8CeuLJRXA7N/Ce8n//xAAeEAACAgIDAQEAAAAAAAAAAAAAAREhMVFBYXGh8P/aAAgBAQABPyG5tsUllEk8SW+zaI2XNMNAu4Sj4Hj/AF9HrqV28MnpyMNB/9oADAMBAAIAAwAAABCP4gP/xAAXEQADAQAAAAAAAAAAAAAAAAAAAREh/9oACAEDAQE/EIWQWqjMh//EABgRAAMBAQAAAAAAAAAAAAAAAAABIRFR/9oACAECAQE/EN02OPDgoP/EACAQAQACAgICAwEAAAAAAAAAAAEAIRFBMbFRYXGBkfD/2gAIAQEAAT8QxXzSGoesxI8xIzJeVA44+pZNRbOO/wC9Tn/IF613HWTY4JS2XT1CygiOBvxp78zE0UN2lxfq7gFyI0aGTon/2Q==&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;image&quot;
+        title=&quot;&quot;
+        src=&quot;/nonbiri-dev-log/static/0e7b5a62fa1de2d61f28d2b06102f4c9/828fb/PXL_001.jpg&quot;
+        srcset=&quot;/nonbiri-dev-log/static/0e7b5a62fa1de2d61f28d2b06102f4c9/ff44c/PXL_001.jpg 158w,
+/nonbiri-dev-log/static/0e7b5a62fa1de2d61f28d2b06102f4c9/a6688/PXL_001.jpg 315w,
+/nonbiri-dev-log/static/0e7b5a62fa1de2d61f28d2b06102f4c9/828fb/PXL_001.jpg 630w,
+/nonbiri-dev-log/static/0e7b5a62fa1de2d61f28d2b06102f4c9/0ede0/PXL_001.jpg 945w,
+/nonbiri-dev-log/static/0e7b5a62fa1de2d61f28d2b06102f4c9/3ac88/PXL_001.jpg 1260w,
+/nonbiri-dev-log/static/0e7b5a62fa1de2d61f28d2b06102f4c9/64715/PXL_001.jpg 6128w&quot;
+        sizes=&quot;(max-width: 630px) 100vw, 630px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;データも公開されているし、こういう風に変化をつけるのも良いな。&lt;/p&gt;
+&lt;h3&gt;kotowsというkotoshelfに似たアプリでテキスト入力できるように&lt;/h3&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 630px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/nonbiri-dev-log/static/53837e9212faa784f9fa39eb2e0d14e5/64715/PXL_002.jpg&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 132.91139240506328%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQG/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//aAAwDAQACEAMQAAABW1uvSOfJM7tKENMKAf/EAB0QAAIBBAMAAAAAAAAAAAAAAAIDAQAEFCMQIjH/2gAIAQEAAQUCBIsnGCmajt/KvI3S81HmMomEcsntx//EABYRAQEBAAAAAAAAAAAAAAAAAAEAEP/aAAgBAwEBPwFh3//EABkRAAIDAQAAAAAAAAAAAAAAAAABAhAhEf/aAAgBAgEBPwGKwa07X//EABwQAAICAgMAAAAAAAAAAAAAAAABAhEQMVFygf/aAAgBAQAGPwKTfJocVon2x4NRqrNIuQ8//8QAHRAAAgIBBQAAAAAAAAAAAAAAAAERMSEQQZGh4f/aAAgBAQABPyFQ7bmrIfY1Nsd4NHKQyTEsokC6Dqhlm70k/9oADAMBAAIAAwAAABAs4oD/xAAYEQEAAwEAAAAAAAAAAAAAAAABABARIf/aAAgBAwEBPxBOs4RDa//EABcRAQEBAQAAAAAAAAAAAAAAAAEAESH/2gAIAQIBAT8QDHI9Qg5a3//EAB4QAQADAAICAwAAAAAAAAAAAAEAESExQXHwgbHB/9oACAEBAAE/EC1giIyiPePzmy7gF3yEHpdECphQ5X2fkA1XJYr5lB73Mch9gSiEz1gxMSFVVuWHGf/Z&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;image&quot;
+        title=&quot;&quot;
+        src=&quot;/nonbiri-dev-log/static/53837e9212faa784f9fa39eb2e0d14e5/828fb/PXL_002.jpg&quot;
+        srcset=&quot;/nonbiri-dev-log/static/53837e9212faa784f9fa39eb2e0d14e5/ff44c/PXL_002.jpg 158w,
+/nonbiri-dev-log/static/53837e9212faa784f9fa39eb2e0d14e5/a6688/PXL_002.jpg 315w,
+/nonbiri-dev-log/static/53837e9212faa784f9fa39eb2e0d14e5/828fb/PXL_002.jpg 630w,
+/nonbiri-dev-log/static/53837e9212faa784f9fa39eb2e0d14e5/0ede0/PXL_002.jpg 945w,
+/nonbiri-dev-log/static/53837e9212faa784f9fa39eb2e0d14e5/3ac88/PXL_002.jpg 1260w,
+/nonbiri-dev-log/static/53837e9212faa784f9fa39eb2e0d14e5/64715/PXL_002.jpg 6128w&quot;
+        sizes=&quot;(max-width: 630px) 100vw, 630px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;kotowsはC言語で作ったけど、AIですぐに実装できてしまった。最近のCでもGUIをきれいに作れるみたい。kotoshelfも動くけど、機能を省いてテキスト入力だけにしたようなイメージのアプリなのでpiBrickに合いそう。&lt;/p&gt;
+&lt;p&gt;キーボードのシールが剥がれ欠けてるのにこの投稿書いていて気づいた。そのうち、もう少し耐久性があるものに張り替えたいと思う。&lt;/p&gt;</content:encoded></item><item><title><![CDATA[piBrick]]></title><description><![CDATA[piBrickの設定をしつつ自作のゲームを動かしてみた  ひきつづき、時間の合間にpiBrickの設定を進めています。
 キーボードが大体設定ができそうになってきたので、スクショ撮影を設定して、
 itch.io…]]></description><link>https://koto2730.github.io/2026/11/23/</link><guid isPermaLink="false">https://koto2730.github.io/2026/11/23/</guid><pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;h4&gt;piBrickの設定をしつつ自作のゲームを動かしてみた&lt;/h4&gt;
 &lt;p&gt;&lt;span
